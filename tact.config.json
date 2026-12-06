@@ -1,0 +1,1 @@
+{ "projects": [ { "name": "p2p_escrow", "path": "./p2p_escrow.tact", "output": "./output/p2p_escrow", "options": { "debug": false } } ] }
