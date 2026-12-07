@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+*.tar.gz
+node20-musl.tar.gz
+dist/
+build/
+*.log
+.DS_Store
